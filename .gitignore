@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# But keep this file
+!scrapeNaistenLentis.js
+
+# Keep also the .gitignore itself
+!.gitignore
